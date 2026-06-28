@@ -10,7 +10,7 @@ def ping(ip):
     )
     return result.returncode == 0
 
-ip = "10.1.0.21"
+ip = "192.168.x.x"
 
 if ping(ip):
     print(f"{ip} is online")
