@@ -4,13 +4,12 @@ from psycopg2 import sql
 
 # Database configuration
 DB_CONFIG = {
-    "dbname": "cctv_ai",
-    "user": "postgres",
-    "password": "123456",
-    "host": "172.17.4.199",
+    "dbname": "DBNAME",
+    "user": "USER",
+    "password": "PASSWORD",
+    "host": "localhost",
     "port": "5432",
 }
-
 
 def get_camera_conn():
     return psycopg2.connect(**DB_CONFIG)
