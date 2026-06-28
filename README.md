@@ -174,7 +174,7 @@ The process repeats continuously.
 
 # System Workflow
 
-![Workflow](docs/workflow.png)
+![Workflow](Animal detection workflow.png)
 
 High-level flow:
 
