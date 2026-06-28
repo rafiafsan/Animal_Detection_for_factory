@@ -1,4 +1,12 @@
-# 🐾 Animal Detection System
+# 🎥 Animal Detection System
+
+<p align="center">
+  <img src="Animal detection workflow.png" alt="CCTV Health Monitoring System Banner" width="100%">
+</p>
+### **AI-Powered Multi-Camera CCTV Monitoring, Health Analysis & Intelligent Alerting**
+Real-time monitoring of hundreds of enterprise CCTV streams using computer vision edge analytics, automatic camera health diagnostics, statistical anomaly detection, and PostgreSQL-based historical logging.
+
+---
 
 > A real-time multi-camera AI surveillance system that continuously monitors RTSP camera streams, detects animals using YOLO object detection, captures evidence screenshots, and supports automatic traversal recovery using PostgreSQL.
 
@@ -174,7 +182,9 @@ The process repeats continuously.
 
 # System Workflow
 
-![Workflow](Animal detection workflow.png)
+![Workflow](docs/workflow.png)
+
+
 
 High-level flow:
 
